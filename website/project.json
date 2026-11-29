@@ -1,0 +1,83 @@
+{
+  "name": "Haven",
+  "category": "Media & backup",
+  "headline": "Your media. Your devices.",
+  "description": "Copy photos, video, audio and files to storage you own. Connect Android sources and desktop sinks, then browse your library and see which devices hold verified copies.",
+  "platforms": [
+    "Android",
+    "macOS",
+    "Windows",
+    "Linux",
+    "Web viewer"
+  ],
+  "features": [
+    [
+      "Choose the destination",
+      "Set a desktop repository folder, optionally place media on a mounted NAS, and enable the device as a sink."
+    ],
+    [
+      "Resume and verify",
+      "Peer transfers persist their progress and verify SHA-256 before reporting an item as stored. Previous originals are retained when replaced."
+    ],
+    [
+      "See your whole library",
+      "Browse media grids, filters, search, a file tree, device roles, transfer progress and revision details."
+    ],
+    [
+      "Bring in Apple Photos",
+      "Import locally available originals, Live Photo companions and album metadata from a selected Photos library on macOS."
+    ],
+    [
+      "Keep both edits",
+      "Revisions replicate between sinks. Concurrent edits retain a named conflict copy instead of silently choosing a winner."
+    ]
+  ],
+  "connections": [
+    [
+      "WebRTC data channels",
+      "Direct source-to-sink file transfer with bounded frames and resumable offsets."
+    ],
+    [
+      "HTTP control service & SDP/ICE signaling",
+      "Account-scoped catalogs, devices, transfer jobs and peer connection setup."
+    ],
+    [
+      "Gravitas PKCE",
+      "Account and device access bound to the signed-in issuer and principal."
+    ]
+  ],
+  "note": "Transfers run while Haven is open. A verified sink receipt establishes the Stored state; metadata and thumbnails alone do not count as a backup.",
+  "accent": "#efc2a3",
+  "icon": "haven.svg",
+  "live": "https://haven.gravitas.cool",
+  "evidence": [
+    "README.md"
+  ],
+  "slug": "haven",
+  "repository": "https://github.com/jeethsuresh/haven",
+  "canonical": "https://jeethsuresh.github.io/haven/",
+  "reviewed_on": "2026-11-29",
+  "source_revision": "b624589a87b2960a613c6a36776bcf67382ec174",
+  "store_listing": true,
+  "store_url": "https://apps.gravitas.cool/apps/haven",
+  "store_label": "View in Bazaar",
+  "icon_file": "product.svg",
+  "related": [
+    {
+      "repo": "appstore",
+      "name": "Bazaar"
+    },
+    {
+      "repo": "river",
+      "name": "River"
+    },
+    {
+      "repo": "office",
+      "name": "Office"
+    },
+    {
+      "repo": "spacetime",
+      "name": "Spacetime"
+    }
+  ]
+}

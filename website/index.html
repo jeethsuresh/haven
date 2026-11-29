@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Copy photos, video, audio and files to storage you own. Connect Android sources and desktop sinks, then browse your library and see which devices hold verified copies.">
+  <meta name="theme-color" content="#101b24">
+  <meta property="og:title" content="Haven · Gravitas">
+  <meta property="og:description" content="Copy photos, video, audio and files to storage you own. Connect Android sources and desktop sinks, then browse your library and see which devices hold verified copies.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jeethsuresh.github.io/haven/">
+  <link rel="canonical" href="https://jeethsuresh.github.io/haven/">
+  <link rel="stylesheet" href="./gravitas.css">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <title>Haven · Gravitas</title>
+</head>
+<body style="--accent:#efc2a3">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header wrap">
+  <a class="brand" href="https://gravitas.cool"><span class="brand-mark" aria-hidden="true"></span>GRAVITAS</a>
+  <nav aria-label="Page"><a href="#capabilities">Capabilities</a><a href="#protocols">Protocols</a><a href="#downloads">Get Haven</a></nav>
+</header>
+<main id="main">
+  <section class="hero wrap" aria-labelledby="project-title">
+    <div class="hero-copy"><p class="eyebrow">Media &amp; backup</p><h1 id="project-title">Haven</h1><p class="headline">Your media. Your devices.</p><p class="lede">Copy photos, video, audio and files to storage you own. Connect Android sources and desktop sinks, then browse your library and see which devices hold verified copies.</p><div class="actions"><a href="https://github.com/jeethsuresh/haven/releases" class="button primary">GitHub Releases</a><a href="https://apps.gravitas.cool/apps/haven" class="button secondary">View in Bazaar</a><a href="https://haven.gravitas.cool" class="text-link">Open web app</a></div></div>
+    <div class="identity-panel"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="icon-stage"><img class="product-icon" src="./product.svg" alt="" width="150" height="150"></div><p>Media &amp; backup<span>Part of the Gravitas collection</span></p></div>
+  </section>
+  <div class="platform-band"><div class="wrap platforms"><span class="eyebrow">Available on</span><div><span>Android</span><span>macOS</span><span>Windows</span><span>Linux</span><span>Web viewer</span></div></div></div>
+  <section id="capabilities" class="section wrap" aria-labelledby="capability-title">
+    <div class="section-intro"><p class="eyebrow">What you can do</p><h2 id="capability-title">Built around<br>your everyday.</h2></div><div class="feature-grid"><article class="feature"><h3>Choose the destination</h3><p>Set a desktop repository folder, optionally place media on a mounted NAS, and enable the device as a sink.</p></article><article class="feature"><h3>Resume and verify</h3><p>Peer transfers persist their progress and verify SHA-256 before reporting an item as stored. Previous originals are retained when replaced.</p></article><article class="feature"><h3>See your whole library</h3><p>Browse media grids, filters, search, a file tree, device roles, transfer progress and revision details.</p></article><article class="feature"><h3>Bring in Apple Photos</h3><p>Import locally available originals, Live Photo companions and album metadata from a selected Photos library on macOS.</p></article><article class="feature"><h3>Keep both edits</h3><p>Revisions replicate between sinks. Concurrent edits retain a named conflict copy instead of silently choosing a winner.</p></article></div>
+  </section>
+  <section class="note-section"><div class="wrap note"><span class="eyebrow">In practice</span><p>Transfers run while Haven is open. A verified sink receipt establishes the Stored state; metadata and thumbnails alone do not count as a backup.</p></div></section>
+  <section id="protocols" class="section wrap protocol-section" aria-labelledby="protocol-title">
+    <div class="section-intro"><p class="eyebrow">For connected apps</p><h2 id="protocol-title">Protocols &<br>capabilities.</h2><p>How Haven connects to the rest of your setup.</p></div>
+    <div class="protocol-content"><div class="registry-heading"><span class="tag">No provider declared</span><a href="./integration.json" class="">Integration manifest</a></div><h3>Protocol Capability Registry</h3><p>This project does not currently declare or register a provider protocol in the Gravitas Protocol Capability Registry. The interfaces below describe its own integrations; they are not PCR capabilities.</p><h3 class="connections-title">Project interfaces</h3><div class="table-scroll"><table><caption class="sr-only">Project interfaces and integrations</caption><tbody><tr><th scope="row">WebRTC data channels</th><td>Direct source-to-sink file transfer with bounded frames and resumable offsets.</td></tr><tr><th scope="row">HTTP control service &amp; SDP/ICE signaling</th><td>Account-scoped catalogs, devices, transfer jobs and peer connection setup.</td></tr><tr><th scope="row">Gravitas PKCE</th><td>Account and device access bound to the signed-in issuer and principal.</td></tr></tbody></table></div><p class="fine"><a href="https://github.com/jeethsuresh/iam-server/blob/main/docs/protocol-registry.md" class="">Read the Gravitas PCR contract</a> · <a href="https://github.com/jeethsuresh/appstore/blob/main/protocols/appstore/1.0.0.json" class="">Authoritative appstore specification</a></p></div>
+  </section>
+  <section id="downloads" class="download-section"><div class="wrap"><p class="eyebrow">Make it yours</p><h2>Get Haven.</h2><div class="download-grid"><article><h3>GitHub Releases</h3><p>Open GitHub Releases for published packages, version notes and checksums where supplied. Available assets vary by project and release.</p><a href="https://github.com/jeethsuresh/haven/releases" class="button primary">View releases</a></article><article><h3>Bazaar</h3><p>Open the project’s Bazaar listing for available platforms, verified installers and release notes. Downloads may require Gravitas sign-in.</p><a href="https://apps.gravitas.cool/apps/haven" class="button secondary">View in Bazaar</a></article></div><a href="https://github.com/jeethsuresh/haven" class="text-link">Explore the repository</a></div></section>
+  <section class="section wrap sources" aria-labelledby="source-title"><div><p class="eyebrow">From the source</p><h2 id="source-title">Details you can inspect.</h2><p>Capabilities reviewed on 2026-11-29, against repository revision <code>b624589a87b2</code>.</p></div><div class="source-list"><a href="https://github.com/jeethsuresh/haven/blob/b624589a87b2960a613c6a36776bcf67382ec174/README.md" class="source-link">README.md</a></div></section>
+</main>
+<footer class="wrap"><div><a class="brand" href="https://gravitas.cool">GRAVITAS</a><p>Explore more from the collection.</p></div><nav aria-label="Related projects"><a href="https://jeethsuresh.github.io/appstore/" class="related-link">Bazaar</a><a href="https://jeethsuresh.github.io/river/" class="related-link">River</a><a href="https://jeethsuresh.github.io/office/" class="related-link">Office</a><a href="https://jeethsuresh.github.io/spacetime/" class="related-link">Spacetime</a></nav><p class="footer-meta">Haven · <a href="https://github.com/jeethsuresh/haven" class="">Source</a> · <a href="https://apps.gravitas.cool" class="">App collection</a></p></footer>
+</body>
+</html>
