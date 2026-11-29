@@ -1,0 +1,26 @@
+{
+  "name": "Haven",
+  "slug": "haven",
+  "repository": "https://github.com/jeethsuresh/haven",
+  "canonical": "https://jeethsuresh.github.io/haven/",
+  "reviewed_on": "2026-11-29",
+  "source_revision": "b624589a87b2960a613c6a36776bcf67382ec174",
+  "pcr_role": "none",
+  "provided_protocols": [],
+  "consumed_protocols": [],
+  "registry_api_version": null,
+  "interfaces": [
+    [
+      "WebRTC data channels",
+      "Direct source-to-sink file transfer with bounded frames and resumable offsets."
+    ],
+    [
+      "HTTP control service & SDP/ICE signaling",
+      "Account-scoped catalogs, devices, transfer jobs and peer connection setup."
+    ],
+    [
+      "Gravitas PKCE",
+      "Account and device access bound to the signed-in issuer and principal."
+    ]
+  ]
+}
