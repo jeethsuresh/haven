@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import 'gravitas_navigation.dart';
 import 'controller.dart';
 import 'model.dart';
+import 'release_details.dart';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
@@ -1148,6 +1149,10 @@ class _HavenHomeState extends State<HavenHome> {
                     'Transfers run while Haven is open.',
                     style: TextStyle(fontSize: 12, color: muted),
                   ),
+                  const Divider(height: 32),
+                  Text('Version', style: Theme.of(context).textTheme.titleMedium),
+                  const SizedBox(height: 8),
+                  const ReleaseDetails(),
                 ],
               ),
             ),

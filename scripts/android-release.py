@@ -2,6 +2,7 @@
 """Build and publish immutable Android releases using GitHub environment secrets."""
 import argparse
 import base64
+from datetime import datetime, timezone
 import hashlib
 import json
 import os
@@ -127,7 +128,7 @@ def properties(value):
     return value.replace("\\", "\\\\").replace("\n", "\\n").replace("\r", "\\r").replace(" ", "\\ ")
 
 
-def build(config):
+def build(config, name):
     values = {key: os.environ.get(key, "") for key in (
         "RELEASE_KEYSTORE_BASE64", "RELEASE_STORE_PASSWORD", "RELEASE_KEY_ALIAS", "RELEASE_KEY_PASSWORD")}
     if not all(values.values()):
@@ -159,7 +160,9 @@ def build(config):
                 "keyAlias": values["RELEASE_KEY_ALIAS"], "keyPassword": values["RELEASE_KEY_PASSWORD"],
             }.items()) + "\n")
             props.chmod(0o600)
-        subprocess.run(config["build"], cwd=ROOT / config["project_dir"], env=env, check=True)
+        released = datetime.now(timezone.utc).date().isoformat()
+        command = [*config["build"], f"--dart-define=APP_VERSION={name}", f"--dart-define=RELEASE_DATE={released}"]
+        subprocess.run(command, cwd=ROOT / config["project_dir"], env=env, check=True)
     finally:
         key.unlink(missing_ok=True)
         if props:
@@ -255,7 +258,7 @@ def main():
             output.write(f"build={str(run).lower()}\npublish={str(wants_publish and run).lower()}\nversion={name}\n")
         print("Release", name, "build", code, "will build" if run else "already published; skipping")
     elif args.action == "build":
-        build(config)
+        build(config, name)
     elif args.action == "stage":
         stage(config, name, code)
     else:

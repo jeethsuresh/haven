@@ -50,6 +50,8 @@ def build(platform, arch, smoke=True):
             settings.write_text(settings.read_text() + f"\nARCHS = {'arm64' if arch == 'arm64' else 'x86_64'}\nONLY_ACTIVE_ARCH = YES\n")
         run([flutter, 'pub', 'get', '--enforce-lockfile'], work)
         defines = ['--dart-define=' + item for item in config.get('defines', [])]
+        defines.extend(['--dart-define=APP_VERSION=' + config['version'],
+                        '--dart-define=RELEASE_DATE=' + time.strftime('%Y-%m-%d', time.gmtime())])
         run([flutter, 'build', platform, '--release', '--no-pub',
              '--build-name=' + config['version'], '--build-number=' + str(config['versionCode']), *defines], work)
         if platform == 'macos':

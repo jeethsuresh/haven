@@ -28,7 +28,9 @@ COPY client/ ./
 FROM flutter-sdk AS frontend-test
 RUN flutter analyze && flutter test
 FROM flutter-sdk AS frontend-build
-RUN flutter build web --release --no-pub --no-web-resources-cdn
+RUN flutter build web --release --no-pub --no-web-resources-cdn \
+    --dart-define=APP_VERSION="$(awk -F'[ +]' '/^version:/ {print $2}' pubspec.yaml)" \
+    --dart-define=RELEASE_DATE="$(date -u +%F)"
 
 FROM gcr.io/distroless/static-debian12:nonroot AS runtime
 LABEL org.opencontainers.image.source=https://github.com/jeethsuresh/haven

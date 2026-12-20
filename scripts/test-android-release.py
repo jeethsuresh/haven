@@ -127,9 +127,12 @@ class ReleaseChecks(unittest.TestCase):
                    "RELEASE_STORE_PASSWORD": "fixture", "RELEASE_KEY_PASSWORD": "fixture", "RELEASE_KEY_ALIAS": "permanent"}
             with patch.object(release, "ROOT", root), patch.dict(os.environ, env), \
                  patch.object(release.subprocess, "check_output", return_value="SHA256: " + "AA:" * 31 + "AA"), \
-                 patch.object(release.subprocess, "run", side_effect=subprocess.CalledProcessError(1, "build-command")):
+                 patch.object(release.subprocess, "run", side_effect=subprocess.CalledProcessError(1, "build-command")) as run:
                 with self.assertRaises(subprocess.CalledProcessError):
-                    release.build(config)
+                    release.build(config, "1.2.3")
+                command = run.call_args.args[0]
+                self.assertIn("--dart-define=APP_VERSION=1.2.3", command)
+                self.assertRegex(command[-1], r"^--dart-define=RELEASE_DATE=\d{4}-\d{2}-\d{2}$")
             self.assertFalse((root / "android-permanent-release.jks").exists())
             self.assertFalse((root / "key.properties").exists())
 
