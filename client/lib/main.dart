@@ -1150,7 +1150,10 @@ class _HavenHomeState extends State<HavenHome> {
                     style: TextStyle(fontSize: 12, color: muted),
                   ),
                   const Divider(height: 32),
-                  Text('Version', style: Theme.of(context).textTheme.titleMedium),
+                  Text(
+                    'Version',
+                    style: Theme.of(context).textTheme.titleMedium,
+                  ),
                   const SizedBox(height: 8),
                   const ReleaseDetails(),
                 ],
