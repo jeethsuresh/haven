@@ -1,7 +1,7 @@
 name: haven
 description: Haven — your media, on your devices.
 publish_to: none
-version: 0.1.0+1
+version: 0.1.9+1
 environment:
   sdk: ^3.10.0
 dependencies:

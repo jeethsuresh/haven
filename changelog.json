@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "0.1.0",
+  "version": "0.1.9",
   "versionCode": 1,
   "changes": [
-    "Open a library preview in a photo-first viewer with a clear count of verified copies and their devices.",
-    "File paths, hashes and revision information are available under File information."
+    "See the app version and release date in This device."
   ]
 }

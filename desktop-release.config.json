@@ -2,16 +2,15 @@
   "name": "Haven",
   "directory": "client",
   "engine": "flutter",
-  "version": "0.1.8",
-  "versionCode": 1008,
+  "version": "0.1.9",
+  "versionCode": 1009,
   "flutterVersion": "3.47.7",
   "flutterRevision": "abaf9c523780a608bd46686fd5e53740a07077f8",
   "defines": [
     "HAVEN_BACKEND=https://haven.gravitas.cool"
   ],
   "changes": [
-    "Open a library preview in a photo-first viewer with a clear count of verified copies and their devices.",
-    "File paths, hashes and revision information are available under File information."
+    "See the app version and release date in This device."
   ],
   "schemaVersion": 1,
   "slug": "haven",
